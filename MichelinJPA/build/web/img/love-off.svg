@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   id="Layer_1"
+   x="0px"
+   y="0px"
+   xml:space="preserve"
+   viewBox="4.3 7 31.8 31"
+   sodipodi:docname="love-off.svg"
+   inkscape:version="1.2.2 (b0a8486, 2022-12-01)"
+   width="31.799999"
+   height="31"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+   id="defs195" /><sodipodi:namedview
+   id="namedview193"
+   pagecolor="#ffffff"
+   bordercolor="#666666"
+   borderopacity="1.0"
+   inkscape:showpageshadow="2"
+   inkscape:pageopacity="0.0"
+   inkscape:pagecheckerboard="0"
+   inkscape:deskcolor="#d1d1d1"
+   showgrid="false"
+   inkscape:zoom="13.105334"
+   inkscape:cx="9.156577"
+   inkscape:cy="10.94974"
+   inkscape:window-width="1728"
+   inkscape:window-height="981"
+   inkscape:window-x="0"
+   inkscape:window-y="25"
+   inkscape:window-maximized="0"
+   inkscape:current-layer="g188" />
+<style
+   type="text/css"
+   id="style182">
+	.st0{fill:none;stroke:#636366;stroke-miterlimit:10;}
+</style>
+<g
+   id="g190"
+   style="stroke:#ff0000;stroke-width:0.4;stroke-dasharray:none">
+	
+	<g
+   id="g188"
+   style="stroke:#ff0000;stroke-width:0.4;stroke-dasharray:none"
+   transform="matrix(0.98285371,0,0,0.98285371,0.32051861,2.6601491)">
+		<path
+   class="st0"
+   d="m 26.680945,7.5635322 c -2.977142,0 -4.763426,1.6870467 -6.450473,3.7710458 -1.687047,-2.0839991 -3.572569,-3.7710458 -6.450473,-3.7710458 -4.763426,0 -8.8321857,3.9695228 -8.8321857,8.8321858 0,7.740567 7.1451387,12.801707 11.9085657,15.878087 1.091617,0.793903 2.083999,1.488571 2.97714,2.083999 l 0.396953,0.396951 0.396952,-0.396951 c 0.595428,-0.595428 1.687047,-1.290096 2.977141,-2.083999 4.763426,-3.175618 11.908566,-8.13752 11.908566,-15.878087 0,-4.862663 -3.969522,-8.8321858 -8.832186,-8.8321858 z"
+   id="path186"
+   sodipodi:nodetypes="scsscccscss"
+   style="stroke:#636366;stroke-width:1.61570332;stroke-dasharray:none;stroke-opacity:1" />
+	</g>
+</g>
+</svg>

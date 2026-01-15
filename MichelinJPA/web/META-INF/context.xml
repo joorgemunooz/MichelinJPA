@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context path="/MichelinJPA">
+  <Resource auth="Container" driverClassName="oracle.jdbc.OracleDriver" maxActive="20" maxIdle="10" maxWait="-1" name="michelin" password="michelin" type="javax.sql.DataSource" url="jdbc:oracle:thin:@80.28.158.14:1521:oradai" username="michelin"/>
+  <Resource auth="Container" driverClassName="oracle.jdbc.OracleDriver" maxActive="20" maxIdle="10" maxWait="-1" name="michelinnn" password="michelin" type="javax.sql.DataSource" url="jdbc:oracle:thin:@80.28.158.14:1521:oradai" username="michelin"/>
+</Context>
